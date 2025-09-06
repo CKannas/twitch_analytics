@@ -35,6 +35,7 @@ def get_oauth_token() -> str:
             "grant_type": "client_credentials",
         },
     ).json()
+
     return resp["access_token"]
 
 
